@@ -4,7 +4,7 @@ export const ruby: License = {
   "reference": "https://spdx.org/licenses/Ruby.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Ruby.json",
-  "referenceNumber": 693,
+  "referenceNumber": 509,
   "name": "Ruby License",
   "licenseId": "Ruby",
   "seeAlso": [

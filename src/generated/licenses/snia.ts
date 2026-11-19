@@ -4,7 +4,7 @@ export const snia: License = {
   "reference": "https://spdx.org/licenses/SNIA.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/SNIA.json",
-  "referenceNumber": 137,
+  "referenceNumber": 213,
   "name": "SNIA Public License 1.1",
   "licenseId": "SNIA",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const libtiff: License = {
   "reference": "https://spdx.org/licenses/libtiff.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/libtiff.json",
-  "referenceNumber": 471,
+  "referenceNumber": 707,
   "name": "libtiff License",
   "licenseId": "libtiff",
   "seeAlso": [

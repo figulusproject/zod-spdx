@@ -4,7 +4,7 @@ export const mit_feh: License = {
   "reference": "https://spdx.org/licenses/MIT-feh.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/MIT-feh.json",
-  "referenceNumber": 425,
+  "referenceNumber": 395,
   "name": "feh License",
   "licenseId": "MIT-feh",
   "seeAlso": [

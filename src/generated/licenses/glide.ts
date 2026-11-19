@@ -4,7 +4,7 @@ export const glide: License = {
   "reference": "https://spdx.org/licenses/Glide.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Glide.json",
-  "referenceNumber": 710,
+  "referenceNumber": 172,
   "name": "3dfx Glide License",
   "licenseId": "Glide",
   "seeAlso": [

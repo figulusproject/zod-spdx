@@ -4,7 +4,7 @@ export const drl_1_1: License = {
   "reference": "https://spdx.org/licenses/DRL-1.1.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/DRL-1.1.json",
-  "referenceNumber": 664,
+  "referenceNumber": 534,
   "name": "Detection Rule License 1.1",
   "licenseId": "DRL-1.1",
   "seeAlso": [

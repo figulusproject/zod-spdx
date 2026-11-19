@@ -4,7 +4,7 @@ export const lsof: License = {
   "reference": "https://spdx.org/licenses/lsof.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/lsof.json",
-  "referenceNumber": 476,
+  "referenceNumber": 420,
   "name": "lsof License",
   "licenseId": "lsof",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const hpnd: License = {
   "reference": "https://spdx.org/licenses/HPND.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/HPND.json",
-  "referenceNumber": 379,
+  "referenceNumber": 430,
   "name": "Historical Permission Notice and Disclaimer",
   "licenseId": "HPND",
   "seeAlso": [

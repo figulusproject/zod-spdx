@@ -4,7 +4,7 @@ export const gd: License = {
   "reference": "https://spdx.org/licenses/GD.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/GD.json",
-  "referenceNumber": 33,
+  "referenceNumber": 626,
   "name": "GD License",
   "licenseId": "GD",
   "seeAlso": [

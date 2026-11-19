@@ -4,7 +4,7 @@ export const freebsd_doc: License = {
   "reference": "https://spdx.org/licenses/FreeBSD-DOC.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/FreeBSD-DOC.json",
-  "referenceNumber": 495,
+  "referenceNumber": 96,
   "name": "FreeBSD Documentation License",
   "licenseId": "FreeBSD-DOC",
   "seeAlso": [

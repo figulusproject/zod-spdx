@@ -4,7 +4,7 @@ export const eupl_1_2: License = {
   "reference": "https://spdx.org/licenses/EUPL-1.2.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/EUPL-1.2.json",
-  "referenceNumber": 499,
+  "referenceNumber": 132,
   "name": "European Union Public License 1.2",
   "licenseId": "EUPL-1.2",
   "seeAlso": [

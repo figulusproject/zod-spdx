@@ -4,7 +4,7 @@ export const fwlw: License = {
   "reference": "https://spdx.org/licenses/fwlw.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/fwlw.json",
-  "referenceNumber": 609,
+  "referenceNumber": 128,
   "name": "fwlw License",
   "licenseId": "fwlw",
   "seeAlso": [

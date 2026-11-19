@@ -4,7 +4,7 @@ export const swl: License = {
   "reference": "https://spdx.org/licenses/SWL.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/SWL.json",
-  "referenceNumber": 420,
+  "referenceNumber": 454,
   "name": "Scheme Widget Library (SWL) Software License Agreement",
   "licenseId": "SWL",
   "seeAlso": [

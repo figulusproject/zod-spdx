@@ -4,7 +4,7 @@ export const ogtsl: License = {
   "reference": "https://spdx.org/licenses/OGTSL.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/OGTSL.json",
-  "referenceNumber": 414,
+  "referenceNumber": 736,
   "name": "Open Group Test Suite License",
   "licenseId": "OGTSL",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const mit_wu: License = {
   "reference": "https://spdx.org/licenses/MIT-Wu.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/MIT-Wu.json",
-  "referenceNumber": 87,
+  "referenceNumber": 609,
   "name": "MIT Tom Wu Variant",
   "licenseId": "MIT-Wu",
   "seeAlso": [

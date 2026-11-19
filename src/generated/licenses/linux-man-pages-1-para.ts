@@ -4,7 +4,7 @@ export const linux_man_pages_1_para: License = {
   "reference": "https://spdx.org/licenses/Linux-man-pages-1-para.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Linux-man-pages-1-para.json",
-  "referenceNumber": 31,
+  "referenceNumber": 191,
   "name": "Linux man-pages - 1 paragraph",
   "licenseId": "Linux-man-pages-1-para",
   "seeAlso": [

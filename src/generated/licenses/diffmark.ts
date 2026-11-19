@@ -4,7 +4,7 @@ export const diffmark: License = {
   "reference": "https://spdx.org/licenses/diffmark.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/diffmark.json",
-  "referenceNumber": 163,
+  "referenceNumber": 477,
   "name": "diffmark license",
   "licenseId": "diffmark",
   "seeAlso": [

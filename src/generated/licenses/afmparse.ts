@@ -4,7 +4,7 @@ export const afmparse: License = {
   "reference": "https://spdx.org/licenses/Afmparse.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Afmparse.json",
-  "referenceNumber": 602,
+  "referenceNumber": 223,
   "name": "Afmparse License",
   "licenseId": "Afmparse",
   "seeAlso": [

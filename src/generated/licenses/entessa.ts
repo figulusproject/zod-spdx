@@ -4,7 +4,7 @@ export const entessa: License = {
   "reference": "https://spdx.org/licenses/Entessa.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Entessa.json",
-  "referenceNumber": 386,
+  "referenceNumber": 727,
   "name": "Entessa Public License v1.0",
   "licenseId": "Entessa",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const cmu_mach_nodoc: License = {
   "reference": "https://spdx.org/licenses/CMU-Mach-nodoc.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/CMU-Mach-nodoc.json",
-  "referenceNumber": 727,
+  "referenceNumber": 374,
   "name": "CMU    Mach - no notices-in-documentation variant",
   "licenseId": "CMU-Mach-nodoc",
   "seeAlso": [

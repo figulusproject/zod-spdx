@@ -4,7 +4,7 @@ export const fair: License = {
   "reference": "https://spdx.org/licenses/Fair.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Fair.json",
-  "referenceNumber": 720,
+  "referenceNumber": 369,
   "name": "Fair License",
   "licenseId": "Fair",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const multics: License = {
   "reference": "https://spdx.org/licenses/Multics.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Multics.json",
-  "referenceNumber": 265,
+  "referenceNumber": 164,
   "name": "Multics License",
   "licenseId": "Multics",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const wxwindows: License = {
   "reference": "https://spdx.org/licenses/wxWindows.html",
   "isDeprecatedLicenseId": true,
   "detailsUrl": "https://spdx.org/licenses/wxWindows.json",
-  "referenceNumber": 94,
+  "referenceNumber": 66,
   "name": "wxWindows Library License",
   "licenseId": "wxWindows",
   "seeAlso": [

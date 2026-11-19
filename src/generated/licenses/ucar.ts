@@ -4,7 +4,7 @@ export const ucar: License = {
   "reference": "https://spdx.org/licenses/UCAR.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/UCAR.json",
-  "referenceNumber": 358,
+  "referenceNumber": 117,
   "name": "UCAR License",
   "licenseId": "UCAR",
   "seeAlso": [

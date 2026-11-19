@@ -4,7 +4,7 @@ export const gtkbook: License = {
   "reference": "https://spdx.org/licenses/gtkbook.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/gtkbook.json",
-  "referenceNumber": 451,
+  "referenceNumber": 495,
   "name": "gtkbook License",
   "licenseId": "gtkbook",
   "seeAlso": [

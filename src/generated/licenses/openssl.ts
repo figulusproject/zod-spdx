@@ -4,7 +4,7 @@ export const openssl: License = {
   "reference": "https://spdx.org/licenses/OpenSSL.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/OpenSSL.json",
-  "referenceNumber": 139,
+  "referenceNumber": 14,
   "name": "OpenSSL License",
   "licenseId": "OpenSSL",
   "seeAlso": [

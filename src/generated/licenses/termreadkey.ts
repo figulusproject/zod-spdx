@@ -4,7 +4,7 @@ export const termreadkey: License = {
   "reference": "https://spdx.org/licenses/TermReadKey.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/TermReadKey.json",
-  "referenceNumber": 512,
+  "referenceNumber": 100,
   "name": "TermReadKey License",
   "licenseId": "TermReadKey",
   "seeAlso": [
