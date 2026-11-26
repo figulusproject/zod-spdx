@@ -4,7 +4,7 @@ export const htmltidy: License = {
   "reference": "https://spdx.org/licenses/HTMLTIDY.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/HTMLTIDY.json",
-  "referenceNumber": 252,
+  "referenceNumber": 299,
   "name": "HTML Tidy License",
   "licenseId": "HTMLTIDY",
   "seeAlso": [

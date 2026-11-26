@@ -4,7 +4,7 @@ export const icu: License = {
   "reference": "https://spdx.org/licenses/ICU.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ICU.json",
-  "referenceNumber": 391,
+  "referenceNumber": 583,
   "name": "ICU License",
   "licenseId": "ICU",
   "seeAlso": [

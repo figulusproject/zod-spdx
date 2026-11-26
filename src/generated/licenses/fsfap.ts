@@ -4,7 +4,7 @@ export const fsfap: License = {
   "reference": "https://spdx.org/licenses/FSFAP.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/FSFAP.json",
-  "referenceNumber": 441,
+  "referenceNumber": 591,
   "name": "FSF All Permissive License",
   "licenseId": "FSFAP",
   "seeAlso": [

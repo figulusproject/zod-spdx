@@ -4,7 +4,7 @@ export const unrar: License = {
   "reference": "https://spdx.org/licenses/UnRAR.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/UnRAR.json",
-  "referenceNumber": 312,
+  "referenceNumber": 36,
   "name": "UnRAR License",
   "licenseId": "UnRAR",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const lgpl_2_1: License = {
   "reference": "https://spdx.org/licenses/LGPL-2.1.html",
   "isDeprecatedLicenseId": true,
   "detailsUrl": "https://spdx.org/licenses/LGPL-2.1.json",
-  "referenceNumber": 26,
+  "referenceNumber": 356,
   "name": "GNU Lesser General Public License v2.1 only",
   "licenseId": "LGPL-2.1",
   "seeAlso": [

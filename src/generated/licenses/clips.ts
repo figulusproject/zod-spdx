@@ -4,7 +4,7 @@ export const clips: License = {
   "reference": "https://spdx.org/licenses/Clips.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Clips.json",
-  "referenceNumber": 559,
+  "referenceNumber": 219,
   "name": "Clips License",
   "licenseId": "Clips",
   "seeAlso": [

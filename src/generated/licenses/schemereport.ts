@@ -4,7 +4,7 @@ export const schemereport: License = {
   "reference": "https://spdx.org/licenses/SchemeReport.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/SchemeReport.json",
-  "referenceNumber": 551,
+  "referenceNumber": 72,
   "name": "Scheme Language Report License",
   "licenseId": "SchemeReport",
   "seeAlso": [],

@@ -4,7 +4,7 @@ export const ulem: License = {
   "reference": "https://spdx.org/licenses/ulem.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ulem.json",
-  "referenceNumber": 194,
+  "referenceNumber": 309,
   "name": "ulem License",
   "licenseId": "ulem",
   "seeAlso": [

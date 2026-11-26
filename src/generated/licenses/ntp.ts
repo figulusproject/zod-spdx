@@ -4,7 +4,7 @@ export const ntp: License = {
   "reference": "https://spdx.org/licenses/NTP.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/NTP.json",
-  "referenceNumber": 512,
+  "referenceNumber": 488,
   "name": "NTP License",
   "licenseId": "NTP",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const imagemagick: License = {
   "reference": "https://spdx.org/licenses/ImageMagick.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ImageMagick.json",
-  "referenceNumber": 322,
+  "referenceNumber": 18,
   "name": "ImageMagick License",
   "licenseId": "ImageMagick",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const bakoma: License = {
   "reference": "https://spdx.org/licenses/BaKoMa.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/BaKoMa.json",
-  "referenceNumber": 280,
+  "referenceNumber": 708,
   "name": "BaKoMa Fonts Licence",
   "licenseId": "BaKoMa",
   "seeAlso": [

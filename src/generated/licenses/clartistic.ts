@@ -4,7 +4,7 @@ export const clartistic: License = {
   "reference": "https://spdx.org/licenses/ClArtistic.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ClArtistic.json",
-  "referenceNumber": 539,
+  "referenceNumber": 171,
   "name": "Clarified Artistic License",
   "licenseId": "ClArtistic",
   "seeAlso": [

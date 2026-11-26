@@ -4,7 +4,7 @@ export const ngrep: License = {
   "reference": "https://spdx.org/licenses/ngrep.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ngrep.json",
-  "referenceNumber": 483,
+  "referenceNumber": 126,
   "name": "ngrep License",
   "licenseId": "ngrep",
   "seeAlso": [

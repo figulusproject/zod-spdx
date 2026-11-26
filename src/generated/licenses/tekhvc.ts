@@ -4,7 +4,7 @@ export const tekhvc: License = {
   "reference": "https://spdx.org/licenses/TekHVC.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/TekHVC.json",
-  "referenceNumber": 475,
+  "referenceNumber": 394,
   "name": "TekHVC License",
   "licenseId": "TekHVC",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const mit: License = {
   "reference": "https://spdx.org/licenses/MIT.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/MIT.json",
-  "referenceNumber": 597,
+  "referenceNumber": 297,
   "name": "MIT License",
   "licenseId": "MIT",
   "seeAlso": [

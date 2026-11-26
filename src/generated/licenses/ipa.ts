@@ -4,7 +4,7 @@ export const ipa: License = {
   "reference": "https://spdx.org/licenses/IPA.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/IPA.json",
-  "referenceNumber": 168,
+  "referenceNumber": 635,
   "name": "IPA Font License",
   "licenseId": "IPA",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const wordnet: License = {
   "reference": "https://spdx.org/licenses/WordNet.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/WordNet.json",
-  "referenceNumber": 584,
+  "referenceNumber": 28,
   "name": "WordNet License",
   "licenseId": "WordNet",
   "seeAlso": [

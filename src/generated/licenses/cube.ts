@@ -4,7 +4,7 @@ export const cube: License = {
   "reference": "https://spdx.org/licenses/Cube.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Cube.json",
-  "referenceNumber": 137,
+  "referenceNumber": 431,
   "name": "Cube License",
   "licenseId": "Cube",
   "seeAlso": [

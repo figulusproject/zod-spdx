@@ -4,7 +4,7 @@ export const dvipdfm: License = {
   "reference": "https://spdx.org/licenses/dvipdfm.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/dvipdfm.json",
-  "referenceNumber": 505,
+  "referenceNumber": 167,
   "name": "dvipdfm License",
   "licenseId": "dvipdfm",
   "seeAlso": [

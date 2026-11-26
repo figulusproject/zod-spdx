@@ -4,7 +4,7 @@ export const abstyles: License = {
   "reference": "https://spdx.org/licenses/Abstyles.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Abstyles.json",
-  "referenceNumber": 401,
+  "referenceNumber": 343,
   "name": "Abstyles License",
   "licenseId": "Abstyles",
   "seeAlso": [

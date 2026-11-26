@@ -4,7 +4,7 @@ export const pnmstitch: License = {
   "reference": "https://spdx.org/licenses/pnmstitch.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/pnmstitch.json",
-  "referenceNumber": 526,
+  "referenceNumber": 86,
   "name": "pnmstitch License",
   "licenseId": "pnmstitch",
   "seeAlso": [

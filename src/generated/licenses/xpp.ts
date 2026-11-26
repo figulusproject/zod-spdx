@@ -4,7 +4,7 @@ export const xpp: License = {
   "reference": "https://spdx.org/licenses/xpp.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/xpp.json",
-  "referenceNumber": 371,
+  "referenceNumber": 262,
   "name": "XPP License",
   "licenseId": "xpp",
   "seeAlso": [

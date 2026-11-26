@@ -4,7 +4,7 @@ export const isc: License = {
   "reference": "https://spdx.org/licenses/ISC.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ISC.json",
-  "referenceNumber": 720,
+  "referenceNumber": 350,
   "name": "ISC License",
   "licenseId": "ISC",
   "seeAlso": [

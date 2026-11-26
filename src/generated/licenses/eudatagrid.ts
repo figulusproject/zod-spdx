@@ -4,7 +4,7 @@ export const eudatagrid: License = {
   "reference": "https://spdx.org/licenses/EUDatagrid.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/EUDatagrid.json",
-  "referenceNumber": 672,
+  "referenceNumber": 423,
   "name": "EU DataGrid Software License",
   "licenseId": "EUDatagrid",
   "seeAlso": [

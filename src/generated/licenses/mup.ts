@@ -4,7 +4,7 @@ export const mup: License = {
   "reference": "https://spdx.org/licenses/Mup.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Mup.json",
-  "referenceNumber": 431,
+  "referenceNumber": 406,
   "name": "Mup License",
   "licenseId": "Mup",
   "seeAlso": [

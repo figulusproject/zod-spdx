@@ -4,7 +4,7 @@ export const xskat: License = {
   "reference": "https://spdx.org/licenses/XSkat.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/XSkat.json",
-  "referenceNumber": 353,
+  "referenceNumber": 620,
   "name": "XSkat License",
   "licenseId": "XSkat",
   "seeAlso": [

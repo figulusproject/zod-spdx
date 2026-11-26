@@ -4,7 +4,7 @@ export const doc: License = {
   "reference": "https://spdx.org/licenses/DOC.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/DOC.json",
-  "referenceNumber": 577,
+  "referenceNumber": 11,
   "name": "DOC License",
   "licenseId": "DOC",
   "seeAlso": [

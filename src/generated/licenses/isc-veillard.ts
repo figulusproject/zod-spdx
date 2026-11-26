@@ -4,7 +4,7 @@ export const isc_veillard: License = {
   "reference": "https://spdx.org/licenses/ISC-Veillard.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ISC-Veillard.json",
-  "referenceNumber": 238,
+  "referenceNumber": 511,
   "name": "ISC Veillard variant",
   "licenseId": "ISC-Veillard",
   "seeAlso": [

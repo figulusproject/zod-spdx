@@ -4,7 +4,7 @@ export const ssh_keyscan: License = {
   "reference": "https://spdx.org/licenses/ssh-keyscan.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/ssh-keyscan.json",
-  "referenceNumber": 504,
+  "referenceNumber": 190,
   "name": "ssh-keyscan License",
   "licenseId": "ssh-keyscan",
   "seeAlso": [

@@ -4,7 +4,7 @@ export const spencer_86: License = {
   "reference": "https://spdx.org/licenses/Spencer-86.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/Spencer-86.json",
-  "referenceNumber": 143,
+  "referenceNumber": 695,
   "name": "Spencer License 86",
   "licenseId": "Spencer-86",
   "seeAlso": [

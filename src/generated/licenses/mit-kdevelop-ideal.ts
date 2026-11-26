@@ -4,7 +4,7 @@ export const mit_kdevelop_ideal: License = {
   "reference": "https://spdx.org/licenses/MIT-kdevelop-ideal.html",
   "isDeprecatedLicenseId": false,
   "detailsUrl": "https://spdx.org/licenses/MIT-kdevelop-ideal.json",
-  "referenceNumber": 244,
+  "referenceNumber": 374,
   "name": "MIT KDevelop Ideal variant",
   "licenseId": "MIT-kdevelop-ideal",
   "seeAlso": [

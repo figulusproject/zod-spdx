@@ -95,6 +95,7 @@ export { bsd_3_clause_no_nuclear_license_2014 } from "./bsd-3-clause-no-nuclear-
 export { bsd_3_clause_no_nuclear_warranty } from "./bsd-3-clause-no-nuclear-warranty.js";
 export { bsd_3_clause_open_mpi } from "./bsd-3-clause-open-mpi.js";
 export { bsd_3_clause_openwebui } from "./bsd-3-clause-openwebui.js";
+export { bsd_3_clause_pos_unchanged } from "./bsd-3-clause-pos-unchanged.js";
 export { bsd_3_clause_sun } from "./bsd-3-clause-sun.js";
 export { bsd_3_clause_tso } from "./bsd-3-clause-tso.js";
 export { bsd_4_clause } from "./bsd-4-clause.js";
@@ -588,6 +589,7 @@ export { paratype_free_font_1_3 } from "./paratype-free-font-1-3.js";
 export { parity_6_0_0 } from "./parity-6-0-0.js";
 export { parity_7_0_0 } from "./parity-7-0-0.js";
 export { pddl_1_0 } from "./pddl-1-0.js";
+export { pdl_japan_1_0 } from "./pdl-japan-1-0.js";
 export { php_3_0 } from "./php-3-0.js";
 export { php_3_01 } from "./php-3-01.js";
 export { pixar } from "./pixar.js";
